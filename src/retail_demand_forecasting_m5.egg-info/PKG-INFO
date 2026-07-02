@@ -1,0 +1,63 @@
+Metadata-Version: 2.4
+Name: retail-demand-forecasting-m5
+Version: 0.1.0
+Summary: Retail Demand Forecasting using Kaggle M5 dataset
+Author: Senior ML Engineer
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: scikit-learn>=1.2.0
+Requires-Dist: pyarrow>=12.0.0
+Requires-Dist: matplotlib>=3.7.0
+Requires-Dist: seaborn>=0.12.0
+Requires-Dist: kaggle>=1.5.0
+Requires-Dist: statsmodels>=0.14.0
+Requires-Dist: lightgbm>=4.0.0
+Requires-Dist: shap>=0.42.1
+Requires-Dist: torch>=2.0.0
+Requires-Dist: streamlit>=1.20.0
+Requires-Dist: plotly>=5.10.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+
+# Retail Demand Forecasting (M5)
+
+Production-grade demand forecasting system based on the Kaggle M5 Forecasting dataset.
+
+## Architecture
+
+The project is structured following modular software engineering and data science best practices.
+
+```text
+├── data/                  # Data directories (raw, interim, processed, external)
+├── models/                # Saved model artifacts
+├── notebooks/             # Jupyter notebooks for EDA and experimentation
+├── src/                   # Source code
+│   ├── config/            # Configuration management
+│   ├── data/              # Data loading and preprocessing
+│   ├── eda/               # Exploratory data analysis
+│   ├── models/            # Forecasting models (Base, Baselines, Statistical)
+│   ├── evaluation/        # Metrics and model comparer
+│   └── utils/             # Reusable utilities (logging, decorators, etc.)
+├── tests/                 # Unit and integration tests
+├── .gitignore
+├── journal.md             # Project progress journal
+├── METRICS.md             # Model evaluation metrics
+├── pyproject.toml         # Python project configuration (deps, ruff, pytest)
+├── README.md              # Project documentation
+└── requirements.txt       # Project dependencies
+```
+
+## Setup
+
+1. Create a virtual environment: `python -m venv .venv`
+2. Activate it: `source .venv/bin/activate` (or `.venv\Scripts\activate` on Windows)
+3. Install dependencies: `pip install -r requirements.txt`
+
+## Running Tests
+
+```bash
+pytest
+```
